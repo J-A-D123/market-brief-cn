@@ -1,0 +1,34 @@
+{
+  "as_of": "2025-05-15",
+  "currency": "CNY",
+  "amount_unit": "yuan",
+  "price": 12,
+  "shares": 1000000,
+  "ttm": {
+    "start": "2024-04-01",
+    "end": "2025-03-31",
+    "published": "2025-04-25",
+    "complete": true,
+    "eps": 0.8,
+    "revenue": 5000000,
+    "net_profit": 800000,
+    "operating_cash_flow": 600000,
+    "cash_from_customers": 5500000,
+    "capex": 650000,
+    "rd_expensed": 300000,
+    "rd_capitalized": 100000
+  },
+  "balance": {
+    "end": "2025-03-31",
+    "published": "2025-04-25",
+    "equity_parent": 6000000
+  },
+  "dividends": {
+    "covered_from": "2024-05-16",
+    "covered_to": "2025-05-15",
+    "payments": [
+      {"date": "2024-06-10", "status": "paid", "basis": "per_10_shares", "amount": 3},
+      {"status": "proposed", "basis": "per_10_shares", "amount": 9}
+    ]
+  }
+}

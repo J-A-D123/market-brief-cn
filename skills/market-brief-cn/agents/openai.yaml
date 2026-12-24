@@ -1,0 +1,4 @@
+interface:
+  display_name: "三地股市复盘与估值"
+  short_description: "聚焦 A 股行情与政策公告，联读港美股，核验科技股盈利质量和估值"
+  default_prompt: "用 $market-brief-cn 做今日三地复盘，详看 A 股，核对公告与估值数据。"

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Market Brief CN</title>
+  <desc id="desc">A Codex skill for China A-shares, Hong Kong and US equities. The decorative candlesticks are illustrative.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".22">
+      <stop stop-color="#0c1a26"/><stop offset="1" stop-color="#112e37"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#759496" opacity=".26" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" fill="url(#ink)" rx="16"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M53 55h13m7 0h13m7 0h13" stroke="#7ce7c3" stroke-width="5"/>
+    <text x="124" y="60" font-size="16" letter-spacing="3.5" fill="#b0d9d0" font-weight="bold">CODEX SKILL</text>
+    <text x="48" y="147" font-weight="bold" font-size="78" letter-spacing="-3" fill="#f2f6f6">Market Brief <tspan fill="#71e9b9">CN</tspan></text>
+    <text x="53" y="204" font-size="23" fill="#bdd0d6">A-shares<tspan fill="#71e9b9">  /  </tspan>Hong Kong<tspan fill="#71e9b9">  /  </tspan>US equities</text>
+    <rect x="684" y="36" width="468" height="180" fill="url(#grid)"/>
+    <path d="M684 143H1150" stroke="#9ccac2" opacity=".4" stroke-dasharray="4 7"/>
+    <g stroke-width="2.5" stroke-linecap="round">
+      <path d="M704 149v55m36-69v43m72-64v55m36-84v53m108-33v43m36-73v57m72-91v55m72-24v60" stroke="#77eac0"/>
+      <path d="M776 120v59m108-106v62m36-24v48m108-109v67m72-67v60" stroke="#ffa987"/>
+    </g>
+    <g stroke-width="16">
+      <path d="M704 166v28m36-45v16m72-35v28m36-55v16m108-1v19m36-52v24m72-53v33m72-6v23" stroke="#77eac0"/>
+      <path d="M776 138v21m108-63v24m36 2v19m108-75v35m72-35v27" stroke="#ffa987"/>
+    </g>
+    <path d="M690 189C771 183 786 171 839 150S922 154 973 134S1048 82 1149 84" stroke="#e2eae9" stroke-width="2" opacity=".65" fill="none"/>
+    <text x="1147" y="227" font-size="12" fill="#a5bfc2" text-anchor="end" letter-spacing="2">ILLUSTRATION</text>
+  </g>
+</svg>

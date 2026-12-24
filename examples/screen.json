@@ -1,0 +1,21 @@
+{
+  "as_of": "2025-05-15",
+  "notes": ["虚构样本。代码只用于校验格式，不代表任何真实证券。"],
+  "results": [
+    {
+      "code": "609991",
+      "valuation": {"trade_date": "2025-05-15", "pe_ttm_x": 15},
+      "reports": [{"report_date":"2025-03-31","notice_date":"2025-04-25","update_date":"2025-04-25","period":"一季报（1–3月累计）","revenue_yoy_pct":12}]
+    },
+    {
+      "code": "609992",
+      "valuation": {"trade_date": "2025-05-15", "pe_ttm_x": 40},
+      "reports": [{"report_date":"2025-03-31","notice_date":"2025-04-25","update_date":"2025-04-25","period":"一季报（1–3月累计）","revenue_yoy_pct":18}]
+    },
+    {
+      "code": "609993",
+      "valuation": {"trade_date": "2025-05-15", "pe_ttm_x": null},
+      "reports": [{"report_date":"2025-03-31","notice_date":"2025-04-25","update_date":"2025-04-25","period":"一季报（1–3月累计）","revenue_yoy_pct":22}]
+    }
+  ]
+}
